@@ -14,7 +14,7 @@ void Display(int iNo)
     static int iCnt = 1;
     static char ch = 'A';
 
-    while(iCnt <= iNo)
+    if(iCnt <= iNo)
     {
         printf("%c\t", ch);
         iCnt++;
